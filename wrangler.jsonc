@@ -1,0 +1,6 @@
+{
+  // Ancien worker « storymakersgroup » : il ne sert plus qu'à rediriger vers le domaine officiel.
+  "name": "storymakersgroup",
+  "compatibility_date": "2025-01-01",
+  "assets": { "directory": "./public" }
+}

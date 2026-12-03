@@ -1,0 +1,14 @@
+PACK DE REDIRECTION — ancienne adresse storymakersgroup.storymakersgroupom.workers.dev
+========================================================================================
+But : l'application installée (et les anciens liens ".../index.html?source=pwa") ouvrent encore l'ancienne adresse.
+Ce pack la fait rediriger automatiquement (301) vers https://storymakersgroup.cg, en gardant le chemin et les paramètres.
+
+Comment l'utiliser (2 minutes) :
+1. Créez un petit dépôt GitHub (ex. "smg-redirect") avec le contenu de ce dossier (wrangler.jsonc + dossier public/).
+2. Cloudflare → Workers & Pages → le worker nommé « storymakersgroup » (l'ANCIEN, pas storymakersgroup1) →
+   Settings → Builds → connecter ce dépôt. Chaque envoi redéploie.
+   (ou en ligne de commande : npx wrangler deploy depuis ce dossier, avec le nom "storymakersgroup".)
+3. Testez : ouvrir https://storymakersgroup.storymakersgroupom.workers.dev/index.html?source=pwa → doit arriver sur storymakersgroup.cg.
+
+Important : NE PAS déployer ce pack sur le worker « storymakersgroup1 » (celui du site officiel) : il le remplacerait par une redirection.
+Non testé en direct (pas d'accès à votre compte Cloudflare depuis mon environnement).
